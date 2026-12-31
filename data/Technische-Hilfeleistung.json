@@ -123,7 +123,7 @@
       "answers": [
         "entgegen der Zugrichtung",
         "in Zugrichtung",
-        "50 % der Anzahl der verwendeten Erdnägel in Zugrichtung, 50 % entgegen der Zugrichtung Fragenkatalog zur Hessischen Feuerwehrleistungsübung"
+        "50 % der Anzahl der verwendeten Erdnägel in Zugrichtung, 50 % entgegen der Zugrichtung"
       ],
       "correctIndex": 1
     },
@@ -139,9 +139,9 @@
     {
       "question": "Was versteht man nach der FwDV 3 unter dem Begriff „Absperrbereich“?",
       "answers": [
-        "Er ist die Aufstellungs-, Bewegungs- und Bereitstellungsfläche für Einsatzkräfte und",
-        "Einsatzmittel.",
-        "Er ist der Bereich, in dem die Maßnahmen zur Beseitigung der Gefahr durchgeführt werden."
+        "Er ist die Aufstellungs-, Bewegungs- und Bereitstellungsfläche für Einsatzkräfte und Einsatzmittel.",
+        "Er ist der Bereich, in dem die Maßnahmen zur Beseitigung der Gefahr durchgeführt werden.",
+        "Er ist die Ablagefläche, auf der die benötigten Einsatzmittel für den Absperrbereich bereitgestellt werden."
       ],
       "correctIndex": 0
     }

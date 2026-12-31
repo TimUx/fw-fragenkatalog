@@ -157,11 +157,11 @@
     {
       "question": "Welche Aufgaben hat der Zivilschutz-Hubschrauber (ZSH)?",
       "answers": [
-        "Er führt eine Schadensbekämpfung aus der Luft durch. Ihn können Vertreter der Presse nutzen, um Aufnahmen von der Schadenstelle zu machen.",
-        "Er kann für andere Behörden und Dienststellen Amtshilfe leisten.",
-        "Fragenkatalog zur Hessischen Feuerwehrleistungsübung"
+        "Er führt eine Schadensbekämpfung aus der Luft durch.",
+        "Ihn können Vertreter der Presse nutzen, um Aufnahmen von der Schadenstelle zu machen.",
+        "Er kann für andere Behörden und Dienststellen Amtshilfe leisten."
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     }
   ]
 }

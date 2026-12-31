@@ -132,7 +132,7 @@
       "answers": [
         "Es ist monatlich eine Einsatzübung durchzuführen.",
         "Wiederholungsübungen sind nicht erforderlich.",
-        "Es muss vor Ablauf von 12 Monaten mindestens eine Wiederholungsübung in einer"
+        "Es muss vor Ablauf von 12 Monaten mindestens eine Wiederholungsübung in einer Atemschutzübungsanlage durchgeführt werden."
       ],
       "correctIndex": 2
     },
@@ -290,13 +290,13 @@
       "correctIndex": 0
     },
     {
-      "question": "Im Atemschutzeinsatz müssen die Kommunikationswege eingehalten werden.",
+      "question": "Im Atemschutzeinsatz müssen die Kommunikationswege eingehalten werden. Welche Aussage trifft zu?",
       "answers": [
-        "Welche Aussage trifft zu?",
         "Der Angriffstrupp übermittelt seine Lagemeldungen an den Maschinisten.",
-        "Der Angriffstrupp übermittelt seine Lagemeldungen an den Einheitsführer."
+        "Der Angriffstrupp übermittelt seine Lagemeldungen an den Einheitsführer.",
+        "Der Angriffstrupp übermittelt seine Lagemeldungen nur nach Aufforderung."
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     }
   ]
 }

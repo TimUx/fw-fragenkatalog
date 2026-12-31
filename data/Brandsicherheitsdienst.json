@@ -58,11 +58,11 @@
     {
       "question": "Welche Aussage über den Brandsicherheitsdienst ist falsch?",
       "answers": [
-        "Der Wachhabende soll Gruppenführer sein. Der Wachposten muss mindestens die Grundausbildung erfolgreich absolviert haben.",
-        "Die Mindeststärke ist die einer Staffel.",
-        "Fragenkatalog zur Hessischen Feuerwehrleistungsübung"
+        "Der Wachhabende soll Gruppenführer sein.",
+        "Der Wachposten muss mindestens die Grundausbildung erfolgreich absolviert haben.",
+        "Die Mindeststärke ist die einer Staffel."
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     }
   ]
 }

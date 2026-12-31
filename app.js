@@ -4,6 +4,7 @@ let activeQuestions = [];
 let current = 0;
 let correct = 0;
 let userAnswers = []; // Track user's answers for each question
+let answerTimer = null; // Läuft, solange das Feedback zur Antwort sichtbar ist
 
 const chapterSelect = document.getElementById("chapterSelect");
 const chapterReview = document.getElementById("chapterReview");
@@ -52,7 +53,17 @@ function formatChapterDisplayName(filename) {
         .replace(/Ue/g, 'Ü');
 }
 
+async function ensureMetaLoaded() {
+    if (chapters.length > 0) return;
+    const r = await fetch("data/meta.json");
+    if (!r.ok) {
+        throw new Error(`Failed to load chapter list: ${r.status} ${r.statusText}`);
+    }
+    chapters = (await r.json()).chapters;
+}
+
 async function ensureAllChaptersLoaded() {
+    await ensureMetaLoaded();
     await Promise.all(chapters.map(async ch => {
         if (!loadedChapters[ch]) {
             const r = await fetch(`data/${ch}`);
@@ -65,14 +76,18 @@ async function ensureAllChaptersLoaded() {
 }
 
 // ======= INIT ========
-fetch("data/meta.json")
-.then(r => r.json())
-.then(data => {
-    chapters = data.chapters;
-});
+ensureMetaLoaded().catch(error => console.error("Error loading chapter list:", error));
 
 // ======= UI ========
+// Verhindert, dass eine noch laufende Antwort-Verzögerung nach dem
+// Verlassen des Quiz die nächste Frage oder das Ergebnis einblendet.
+function cancelPendingAnswer(){
+    clearTimeout(answerTimer);
+    answerTimer = null;
+}
+
 function showWelcome(){
+    cancelPendingAnswer();
     welcome.classList.remove("hidden");
     chapterSelect.classList.add("hidden");
     chapterReview.classList.add("hidden");
@@ -81,6 +96,7 @@ function showWelcome(){
 }
 
 async function openChapterMode(){
+    cancelPendingAnswer();
     welcome.classList.add("hidden");
     chapterSelect.classList.remove("hidden");
     chapterReview.classList.add("hidden");
@@ -125,6 +141,7 @@ function loadChapter(name){
 
 // ======= CHAPTER REVIEW ========
 async function openChapterReview(){
+    cancelPendingAnswer();
     welcome.classList.add("hidden");
     chapterReview.classList.remove("hidden");
     chapterSelect.classList.add("hidden");
@@ -197,21 +214,21 @@ async function showChapterContent(name){
 
 // ======= EXAM MODE ========
 async function startExam(){
-    let allQuestions = [];
-
-    for(const c of chapters){
-        if(!loadedChapters[c]){
-            const r = await fetch(`data/${c}`);
-            loadedChapters[c] = await r.json();
-        }
-        allQuestions.push(...loadedChapters[c].questions);
+    try {
+        await ensureAllChaptersLoaded();
+    } catch(error) {
+        console.error("Error loading chapters:", error);
+        alert("Fehler beim Laden der Fragen. Bitte versuchen Sie es erneut.");
+        return;
     }
 
+    const allQuestions = chapters.flatMap(c => loadedChapters[c].questions);
     startQuiz(shuffle(allQuestions).slice(0,30));
 }
 
 // ======= QUIZ ========
 function startQuiz(list){
+    cancelPendingAnswer();
     welcome.classList.add("hidden");
     chapterSelect.classList.add("hidden");
     chapterReview.classList.add("hidden");
@@ -253,6 +270,9 @@ function loadQuestion(){
 }
 
 function answer(i){
+    // Weitere Klicks ignorieren, bis die nächste Frage geladen ist
+    if(answerTimer !== null) return;
+
     const q = activeQuestions[current];
     const answers = document.querySelectorAll(".answer");
 
@@ -271,7 +291,8 @@ function answer(i){
         answers[q.correctIndex].classList.add("correct");
     }
 
-    setTimeout(()=>{
+    answerTimer = setTimeout(()=>{
+        answerTimer = null;
         current++;
         loadQuestion();
     },700);
@@ -342,6 +363,13 @@ function showResult(){
     result.innerHTML = resultHTML;
 }
 
+// Fisher-Yates auf einer Kopie: gleichverteilt, und die Reihenfolge
+// der geladenen Kapitel bleibt für "Kapitel nachlesen" erhalten.
 function shuffle(arr){
-    return arr.sort(()=>Math.random()-0.5);
+    const copy = arr.slice();
+    for(let i = copy.length - 1; i > 0; i--){
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
 }
