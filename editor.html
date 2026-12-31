@@ -451,6 +451,14 @@
             return filename.replace('.json', '').replace(/-/g, ' ');
         }
 
+        function escapeHtml(text) {
+            return String(text)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;');
+        }
+
         function loadChapter() {
             const select = document.getElementById('chapterSelect');
             const chapterFile = select.value;
@@ -493,14 +501,14 @@
             div.className = 'question-card' + (question.placeholder ? ' placeholder' : '');
             
             const isPlaceholder = question.placeholder ? '<span class="question-badge">PLATZHALTER</span>' : '';
-            const currentImage = question.image || '';
+            const currentImage = escapeHtml(question.image || '');
             
             div.innerHTML = `
                 <div class="question-header">
                     <span class="question-number">Frage ${index + 1}</span>
                     ${isPlaceholder}
                 </div>
-                <textarea class="question-text" id="q-text-${index}">${question.question}</textarea>
+                <textarea class="question-text" id="q-text-${index}">${escapeHtml(question.question)}</textarea>
                 
                 <div class="image-section">
                     <h4>🖼️ Piktogramm/Bild (optional)</h4>
@@ -530,7 +538,7 @@
                     ${question.answers.map((ans, i) => `
                         <div class="answer-row ${i === question.correctIndex ? 'correct' : ''}">
                             <input type="radio" name="correct-${index}" value="${i}" ${i === question.correctIndex ? 'checked' : ''} onchange="updateCorrectAnswer(${index}, ${i})">
-                            <input type="text" id="q-${index}-a-${i}" value="${ans}" placeholder="Antwort ${i + 1}">
+                            <input type="text" id="q-${index}-a-${i}" value="${escapeHtml(ans)}" placeholder="Antwort ${i + 1}">
                         </div>
                     `).join('')}
                 </div>

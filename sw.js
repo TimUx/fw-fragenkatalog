@@ -1,6 +1,6 @@
 // Cache-Version bei jedem inhaltlichen Update hochzählen,
 // damit Clients ihren alten Cache verwerfen.
-const CACHE_VERSION = 'v3';
+const CACHE_VERSION = 'v4';
 const CACHE_NAME = `ffw-fragenkatalog-${CACHE_VERSION}`;
 
 // Nur der App-Shell wird vorab gecacht. Die Fragen-JSONs bewusst NICHT,
