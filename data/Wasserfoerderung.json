@@ -53,7 +53,7 @@
         "… von einer Pumpe in die nächste Pumpe.",
         "… von einer Pumpe in die Strahlrohre."
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     },
     {
       "question": "Welche Aussage bezüglich des Förderstroms bei einer Löschwasserförderung ist richtig?",
@@ -89,7 +89,7 @@
         "ein Schlauch je 200 m Förderstrecke",
         "ein Schlauch je 100 m Förderstrecke"
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     }
   ]
 }

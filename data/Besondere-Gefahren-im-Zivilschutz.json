@@ -148,11 +148,11 @@
     {
       "question": "Welches Bundesamt unterstützt die Arbeit im Zivilschutz?",
       "answers": [
-        "das Bundesamt für Katastrophenschutz das Bundeszivilschutzamt",
-        "das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe",
-        "Fragenkatalog zur Hessischen Feuerwehrleistungsübung"
+        "das Bundesamt für Katastrophenschutz",
+        "das Bundeszivilschutzamt",
+        "das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe"
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     }
   ]
 }

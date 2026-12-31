@@ -211,9 +211,9 @@
     {
       "question": "Welches ist keine Aufgabe der Gemeinde nach dem HBKG?",
       "answers": [
-        "die Sicherstellung der rettungsdienstlichen Versorgung die Bedarfs- und Entwicklungsplanung",
-        "für die Ausbildung der Feuerwehrangehörigen zu sorgen",
-        "Fragenkatalog zur Hessischen Feuerwehrleistungsübung"
+        "die Sicherstellung der rettungsdienstlichen Versorgung",
+        "die Bedarfs- und Entwicklungsplanung",
+        "für die Ausbildung der Feuerwehrangehörigen zu sorgen"
       ],
       "correctIndex": 0
     }

@@ -149,10 +149,10 @@
       "question": "Wie viele Feuerwehrangehörige sind bei der Vornahme einer 4-teiligen Steckleiter nach der FwDV 10 „Die tragbaren Leitern“ erforderlich?",
       "answers": [
         "fünf Feuerwehrangehörige",
-        "drei oder vier Feuerwehrangehörige zwei Feuerwehrangehörige",
-        "zwei Feuerwehrangehörige "
+        "drei oder vier Feuerwehrangehörige",
+        "zwei Feuerwehrangehörige"
       ],
-      "correctIndex": 2
+      "correctIndex": 1
     },
     {
       "question": "Wer unterstützt nach der FwDV 10 \"Die tragbaren Leitern\" die Trupps bei der Entnahme tragbarer Leitern vom Fahrzeug?",

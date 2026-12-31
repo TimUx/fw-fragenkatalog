@@ -56,13 +56,13 @@
       "correctIndex": 2
     },
     {
-      "question": "Buchstabieren Sie das Wort „FALSCH“ nach der „Buchstabiertafel Inland“. Ich buchstabiere: Foxtrott, Alpha, Lima, Sierra, Charlie, Hotel",
+      "question": "Buchstabieren Sie das Wort „FALSCH“ nach der „Buchstabiertafel Inland“. Ich buchstabiere:",
       "answers": [
+        "Foxtrott, Alpha, Lima, Sierra, Charlie, Hotel",
         "Friedrich, Anton, Ludwig, Schule",
-        "",
         "Friedrich, Anna, Leopold, Schule"
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     },
     {
       "question": "Welche Einrichtung ist der funkbetriebliche Mittelpunkt eines Funkverkehrskreises?",

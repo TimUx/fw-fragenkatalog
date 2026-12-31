@@ -44,7 +44,7 @@
         "Beim Einsatz ist keine besondere Schutzausrüstung erforderlich.",
         "Bei Übungen und im Einsatz ist die persönliche Schutzausrüstung zu tragen, die vor den vorhandenen und den zu erwartenden Gefahren schützt. Mindestens: Feuerwehrschutzanzug, Feuerwehrhelm mit Nackenschutz und Feuerwehrschutzhandschuhe, Feuerwehrschutzschuhwerk"
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     },
     {
       "question": "Bis zu welcher Höhe dürfen nach der UVV-Feuerwehren (DGUV-Vorschrift 49), in Verbindung mit DGUV-Regel 105-049 „Feuerwehren“, Selbstrettungsübungen unter besonderen Sicherungsmaßnahmen durchgeführt werden?",
@@ -104,10 +104,10 @@
       "question": "In welchem Fall dürfen schadhafte Leitern nach der DGUV Information 208-016 „Handlungsanleitung für den Umgang mit Leitern und Tritten“ wieder benutzt werden?",
       "answers": [
         "Sie dürfen nie mehr benutzt werden.",
-        "Sie dürfen wieder benutzt werden, wenn sie geflickt und gestrichen sind.D",
-        "er Arbeitgeber hat sicherzustellen, dass Leitern und Tritte nach Instandsetzungsarbeiten, welche die Sicherheit dieser Arbeitsmittel beeinträchtigen können, auf ihren sicheren Zustand geprüft werden."
+        "Sie dürfen wieder benutzt werden, wenn sie geflickt und gestrichen sind.",
+        "Der Arbeitgeber hat sicherzustellen, dass Leitern und Tritte nach Instandsetzungsarbeiten, welche die Sicherheit dieser Arbeitsmittel beeinträchtigen können, auf ihren sicheren Zustand geprüft werden."
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     },
     {
       "question": "Was ist bei Leitern, die an Verkehrswegen aufgestellt sind, nach der DGUV Information 208016 „Handlungsanleitung für den Umgang mit Leitern und Tritten“ zu beachten?",
@@ -188,7 +188,7 @@
         "auf den Namen des zuständigen Ausbilders ",
         "dass es sich um einen Feuerwehrdienstunfall handelt und dass die Unfallkasse Hessen der Versicherungsträger ist"
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     {
       "question": "Sie sind aktives Mitglied der Freiwilligen Feuerwehr und werden auf dem Heimweg nach einer Feuerwehrübung durch einen Unfall verletzt. Deckt die gesetzliche Unfallversicherung diesen Fall ab?",
@@ -256,11 +256,11 @@
     {
       "question": "Was ist nach UVV-Feuerwehren (DGUV-Vorschrift 49) bei Ausbildungen, Übungen und Vorführungen mit Sprungrettungsgeräten zu beachten?",
       "answers": [
-        "Übungen dürfen bis zu einer Höhe von 16m durchgeführt werden. Zu Ausbildungszwecken darf auch gesprungen werden.",
-        "Zu Ausbildungs-, Übungs- und Vorführungszwecken darf nicht gesprungen werden.",
-        "Fragenkatalog zur Hessischen Feuerwehrleistungsübung"
+        "Übungen dürfen bis zu einer Höhe von 16 m durchgeführt werden.",
+        "Zu Ausbildungszwecken darf auch gesprungen werden.",
+        "Zu Ausbildungs-, Übungs- und Vorführungszwecken darf nicht gesprungen werden."
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     }
   ]
 }
